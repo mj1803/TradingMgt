@@ -1,0 +1,15 @@
+{
+  "name": "trading212-portfolio-manager",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local portfolio dashboard and rebalance planner for Trading 212.",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
